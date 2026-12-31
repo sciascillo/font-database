@@ -37,3 +37,6 @@ L'attribuzione deve accompagnare ciascuna opera o pubblicazione in cui il caratt
 ### Attribution requirement (English)
 
 The **Akiba Brawlers** typeface is the work of **sciascillo - Francesco Maria Mongelli**, who retains all rights therein. Use of the typeface, in whole or in part, in any medium or format, is permitted free of charge **subject to clear and visible attribution to the author in every instance of use**. Required credit: `Font "Akiba Brawlers" by sciascillo - Francesco Maria Mongelli`. Redistribution must include this notice and the license in full. No ownership or other rights are transferred.
+
+
+[![🥟 Buy me a Panzerotto](https://img.shields.io/badge/%F0%9F%A5%9F_Buy_me_a_Panzerotto-e4002b?style=for-the-badge)](https://buymeacoffee.com/sciascillo)
