@@ -10,7 +10,7 @@ Carattere display in stile fighting game / arcade, con profilo frastagliato e gl
 
 - **Titolare dei diritti:** sciascillo - Francesco Maria Mongelli
 - **Designer:** sciascillo - Francesco Maria Mongelli
-- **Versione:** 2.220
+- **Versione:** 2.300
 - **Caratteri:** 157 — maiuscole, minuscole, numeri, caratteri speciali e lettere accentate (ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞ àáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿß)
 - **Formati:** TTF, OTF, WOFF, WOFF2 e ZIP completo
 - **Prova online:** dal sito è possibile comporre un testo di prova, variarne il corpo e lo sfondo prima del download
