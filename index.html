@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Font Database — Akiba Brawlers</title>
+<meta name="description" content="Font Database: prova e scarica gratis il font Akiba Brawlers di sciascillo - Francesco Maria Mongelli. Citazione obbligatoria a ogni uso.">
+<link rel="stylesheet" href="fonts/akiba-brawlers.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#">FONT<span>DATABASE</span></a>
+    <nav>
+      <a href="#fonts">Font</a>
+      <a href="#prova">Prova</a>
+      <a href="#caratteri">Caratteri</a>
+      <a href="#licenza">Licenza</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Scarica font gratis,<br>provali prima.</h1>
+    <p>Archivio di font display. Il primo in lista è <strong>Akiba Brawlers</strong>, di <strong>sciascillo - Francesco Maria Mongelli</strong>.</p>
+    <div class="searchbox">
+      <input id="search" type="search" placeholder="Cerca un font… (es. Akiba)" aria-label="Cerca un font">
+    </div>
+    <div class="cats">
+      <button class="cat active" data-cat="all">Tutti</button>
+      <button class="cat" data-cat="display">Display</button>
+      <button class="cat" data-cat="fighting">Fighting / Arcade</button>
+      <button class="cat" data-cat="outline">Outline</button>
+    </div>
+  </div>
+</section>
+
+<main class="wrap" id="fonts">
+  <div class="list-head">
+    <h2>Font in archivio</h2>
+    <span id="count">1 font</span>
+  </div>
+
+  <article class="font-card" data-name="akiba brawlers" data-cats="display fighting outline">
+    <div class="card-top">
+      <div>
+        <div class="rank">#1 in lista</div>
+        <h3 class="font-name">Akiba Brawlers</h3>
+        <p class="meta">di <strong>sciascillo - Francesco Maria Mongelli</strong> · Display / Fighting / Outline · 157 caratteri · v1.000</p>
+      </div>
+      <button class="download-main" data-download="AkibaBrawlers-font.zip">⬇ Scarica gratis</button>
+    </div>
+
+    <div class="preview" id="preview" contenteditable="true" spellcheck="false" aria-label="Anteprima modificabile">AKIBA BRAWLERS</div>
+
+    <section class="tester" id="prova">
+      <label for="try-text">Provalo qui — scrivi il tuo testo</label>
+      <div class="tester-row">
+        <input id="try-text" type="text" value="Città perché è già così!" maxlength="80">
+        <label class="size-label">Dimensione
+          <input id="try-size" type="range" min="24" max="140" value="72">
+          <span id="size-val">72px</span>
+        </label>
+        <button id="toggle-bg" type="button">Sfondo scuro</button>
+      </div>
+      <div class="try-output" id="try-output">Città perché è già così!</div>
+    </section>
+
+    <div class="downloads">
+      <span>Formati:</span>
+      <button data-download="AkibaBrawlers-Regular.ttf">TTF</button>
+      <button data-download="AkibaBrawlers-Regular.otf">OTF</button>
+      <button data-download="AkibaBrawlers-Regular.woff2">WOFF2</button>
+      <button data-download="AkibaBrawlers-Regular.woff">WOFF</button>
+      <button data-download="AkibaBrawlers-font.zip">ZIP completo</button>
+    </div>
+
+    <section class="charset" id="caratteri">
+      <h4>Set di caratteri</h4>
+      <p class="glyphs">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>
+      abcdefghijklmnopqrstuvwxyz<br>
+      0123456789<br>
+      !?@#$%&amp;*()_+-={}[]:;"'&lt;&gt;,./\|~`^<br>
+      ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞ<br>
+      àáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿß</p>
+    </section>
+
+    <section class="license" id="licenza">
+      <h4>Licenza e citazione obbligatoria</h4>
+      <p>Il font <strong>Akiba Brawlers</strong> è di proprietà di <strong>sciascillo - Francesco Maria Mongelli</strong>, che ne è anche il designer. Puoi scaricarlo e usarlo gratis, <strong>a condizione di citare sciascillo - Francesco Maria Mongelli ogni volta che il font viene usato</strong>.</p>
+      <div class="credit-box">
+        <code id="credit-text">Font "Akiba Brawlers" di sciascillo - Francesco Maria Mongelli</code>
+        <button id="copy-credit" type="button">Copia citazione</button>
+      </div>
+      <p class="small">© 2026 sciascillo - Francesco Maria Mongelli. Tutti i diritti riservati.</p>
+    </section>
+  </article>
+
+  <p id="no-results" class="no-results" hidden>Nessun font trovato per questa ricerca.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Font Database</strong> · Akiba Brawlers © 2026 sciascillo - Francesco Maria Mongelli · Download gratuito con citazione obbligatoria a ogni uso.</p>
+  </div>
+</footer>
+
+<script src="assets/downloads.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
